@@ -26,6 +26,8 @@ There is also a command line project, `WordSearchCmd`, which handles taking in a
 
 I'd like to be able to build crossword puzzles, so that might be the next project.
 
+In the future these tools should have an API and web interface so they can be made more accessible.
+
 ### WordSearch
 
 There are a lot of edge conditions I'd like to better handle, like having an anti-word list which can be used to make sure a word _doesn't_ show up in the resulting grid.
