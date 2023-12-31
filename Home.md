@@ -6,9 +6,9 @@ It shouldn't be so hard to make a word game or puzzle!
 
 There are a lot of word games and puzzles that require payment for access to the tools for building them or provide free-ish, but limited or scammy, tools.
 
-`WordGames` is meant to be a free and open tool that is simple to use and doesn't restrict functionality.
+`WordGames` is meant to be a collection of free and open tools for building word games and puzzles that are simple to use and don't restrict functionality.
 
-`WordGames` is the overall collection of tools for building word games and puzzles. The individual games are projects that can stand alone for easy re-use.
+The projects inside `WordGames` are individual tools to make word games that can be used alone or reused for other projects.
 
 ## What's available?
 
